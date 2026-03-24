@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h2>Authorization Code:</h2>
+    <code id="out" style="font-size:1.4em; word-break:break-all;"></code>
+    <script>
+      const code = new URLSearchParams(window.location.search).get('code');
+      document.getElementById('out').textContent = code || 'No code found in URL';
+    </script>
+  </body>
+</html>
